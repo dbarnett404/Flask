@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Movie Reviews</title>
+</head>
+<body>
+
+    <h1>Movie Reviews</h1>
+
+    <h2>Our Movies</h2>
+
+    <ul>
+        {% for movie in movies %}
+            <li>
+                {{ movie.title }}
+                ({{ movie.year }})
+                - Rating: {{ movie.rating }}
+            </li>
+        {% endfor %}
+    </ul>
+
+</body>
+</html>
